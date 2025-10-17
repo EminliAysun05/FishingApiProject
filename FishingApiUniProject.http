@@ -1,0 +1,6 @@
+@FishingApiUniProject_HostAddress = http://localhost:5076
+
+GET {{FishingApiUniProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
